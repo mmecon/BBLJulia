@@ -1,0 +1,111 @@
+Precompiling packages...
+   9136.4 ms  ✓ BBLJulia
+  1 dependency successfully precompiled in 10 seconds. 81 already precompiled.
+Precompiling packages...
+    286.2 ms  ✓ Plots (serial)
+  1 dependency successfully precompiled in 0 seconds
+Precompiling packages...
+   1004.0 ms  ✓ BBLJuliaPlotsExt (serial)
+  1 dependency successfully precompiled in 1 seconds
+Test Summary:         | Pass  Total  Time
+headless package load |    5      5  0.1s
+Test Summary:                               | Pass  Total  Time
+configuration and empirical state transform |   20     20  0.9s
+Test Summary:              | Pass  Total  Time
+state encoding round trips |  245    245  0.1s
+Test Summary:               | Pass  Total  Time
+demand and cost first stage |   17     17  3.8s
+Test Summary:                                | Pass  Total  Time
+estimation fidelity: local-linear regression |    4      4  0.4s
+Test Summary:                                             | Pass  Total  Time
+estimation fidelity: entry CCP geometry and full indexing |    7      7  0.2s
+Test Summary:                                         | Pass  Total  Time
+estimation fidelity: policy bounds and inactive ranks |    4      4  1.4s
+Test Summary:                                                     | Pass  Total  Time
+estimation fidelity: entrant insertion, timing, and CDF direction |   12     12  0.9s
+Test Summary:                                              | Pass  Total  Time
+entry CDF diagnostics expose extrapolation before bounding |   10     10  0.1s
+Test Summary:                                                      | Pass  Total  Time
+estimation fidelity: full entry indexing and per-period exit reset |    2      2  0.3s
+Test Summary:                                                   | Pass  Total  Time
+estimation fidelity: deterministic W streams and MD constraints |    8      8  2.7s
+Test Summary:                                                   | Pass  Total  Time
+estimation fidelity: grouped common-shock transition likelihood |    7      7  1.5s
+Test Summary:                                                       | Pass  Total  Time
+estimation fidelity: nonnegative instruments and exit-state support |    5      5  0.3s
+Test Summary:                                   | Pass  Total  Time
+estimation fidelity: inequality diagnostics API |    6      6  1.0s
+Test Summary:                                        | Pass  Total  Time
+estimation fidelity: inequality ordered exit cascade |    1      1  0.1s
+Test Summary:                                      | Pass  Total  Time
+empirical panel identity and time-step integration |   16     16  3.9s
+Test Summary:                                                | Pass  Total  Time
+resampling preserves observables and breaks artificial links |    9      9  0.5s
+Test Summary:                                           | Pass  Total  Time
+genuine and reproducible empirical resampling inference |   12     12  0.9s
+Test Summary:                                                  | Pass  Total  Time
+weak first stage is explicit and empirical data stay immutable |    4      4  3.2s
+Test Summary:                  | Pass  Total  Time
+active-product Bertrand market |    8      8  0.5s
+Test Summary:                               | Pass  Total  Time
+DGP coherence and persistent transition IDs |   12     12  1.2s
+Test Summary:                                       | Pass  Total  Time
+exit-created entry opportunity uses official timing |    5      5  0.1s
+Test Summary:                                     | Pass  Total  Time
+discounted DT entry cutoff and convergence guards |    5      5  0.8s
+Test Summary:                         | Pass  Total  Time
+CT censored exposure and identity map |    6      6  1.3s
+Test Summary:              | Pass  Total  Time
+regulatory credit clearing |    8      8  0.2s
+Test Summary:                                | Pass  Total  Time
+CT closed form: one firm, two quality levels |    7      7  0.2s
+Test Summary:                                   | Pass  Total  Time
+CT duopoly: exact evaluation and best responses |   13     13  1.9s
+Test Summary:                                         | Pass  Total  Time
+CT duopoly: period-Δ equilibria converge at rate O(Δ) |    6      6  0.4s
+Test Summary:                                                 | Pass  Total  Time
+CT duopoly: simulator transitions, accounting and event rates |    9      9  0.7s
+Test Summary:                                 | Pass  Total  Time
+GAUSS pooled policy symmetry and rank support |    9      9  0.6s
+Test Summary:                                            | Pass  Total  Time
+GAUSS raw exit indices preserve counterfactual W vectors |    4      4  0.2s
+Test Summary:                                              | Pass  Total  Time
+payoff identification requires independent active loadings |   18     18  0.2s
+Test Summary:                                              | Pass  Total  Time
+post-exit market outcomes include the terminal observation |    9      9  0.4s
+Test Summary:                                         | Pass  Total  Time
+oracle profits and explicit static-demand conventions |   10     10  0.0s
+Test Summary:                                           | Pass  Total  Time
+equilibrium calibration is bound to the reference files |   27     27  2.3s
+Test Summary:                                         | Pass  Total  Time
+GAUSS encoding formula on the complete reference grid |    5      5  0.2s
+Test Summary:                               | Pass  Total  Time
+GAUSS llreg2 and missing wllreg counterpart |    7      7  0.6s
+Test Summary:                                      | Pass  Total  Time
+GAUSS normalized Bertrand FOC at very small shares |   12     12  0.3s
+Test Summary:                                    | Pass  Total  Time
+GAUSS invlik shared-shock branches and wmd signs |    9      9  0.4s
+Test Summary:                                     | Pass  Total  Time
+GAUSS entry value simulation with identical draws |   30     30  0.4s
+Test Summary:                | Pass  Total  Time
+GAUSS-exact llreg2 rank rule |  331    331  0.6s
+Test Summary:                                        | Pass  Total  Time
+GAUSS-exact pooled policies run in state-index units |  342    342  0.3s
+Test Summary:                                   | Pass  Total  Time
+GAUSS-exact entry CCP runs in state-index units | 1776   1776  0.3s
+Test Summary:                  | Pass  Total  Time
+GAUSS-exact raw entry-cost CDF |   21     21  0.5s
+Test Summary:                        | Pass  Total  Time
+gauss_exact driver switch validation |    2      2  1.9s
+Test Summary:                                      | Pass  Total  Time
+exact W evaluation has analytic discounted payoffs |    7      7  1.0s
+Test Summary:                                                 | Pass  Total  Time
+Bellman refinement repairs an inaccurate factorization result |    3      3  0.2s
+Test Summary:                                                 | Pass  Total  Time
+criterion inversion preserves flat and set-identified regions |   11     11  0.4s
+Test Summary:                                               | Pass  Total  Time
+candidate-dependent critical values and fixed normalization |  103    103  0.0s
+Test Summary:                                           | Pass  Total  Time
+subsample failure is retained and invalidates inference |   12     12  1.5s
+Test Summary:            | Pass  Total  Time
+optional Plots extension |    3      3  1.8s

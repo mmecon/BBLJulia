@@ -1,0 +1,15 @@
+name: Julia package checks
+on: [push, pull_request]
+jobs:
+  julia:
+    runs-on: ubuntu-latest
+    env:
+      JULIA_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: '1.12'
+      - uses: julia-actions/cache@v2
+      - run: julia --project=. -e 'using Pkg; Pkg.instantiate(); Pkg.test()'
+      - run: julia --project=. examples/simulate.jl

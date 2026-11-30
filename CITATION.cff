@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, cite BBLJulia and the preferred methods article."
+type: software
+title: "BBLJulia"
+version: 0.1.0
+date-released: 2026-11-30
+repository-code: "https://github.com/mmecon/BBLJulia"
+url: "https://github.com/mmecon/BBLJulia"
+license: MIT
+authors:
+  - given-names: Mirlind
+    family-names: Mustafa
+preferred-citation:
+  type: article
+  title: "Estimating Dynamic Models of Imperfect Competition"
+  authors:
+    - given-names: Patrick
+      family-names: Bajari
+    - given-names: C. Lanier
+      family-names: Benkard
+    - given-names: Jonathan
+      family-names: Levin
+  journal: Econometrica
+  volume: 75
+  issue: 5
+  start: 1331
+  end: 1370
+  year: 2007
+  doi: "10.1111/j.1468-0262.2007.00801.x"

@@ -1,0 +1,344 @@
+{
+  "project": "BBLJulia",
+  "intended_repository": "https://github.com/mmecon/BBLJulia",
+  "status": "Release source manifest",
+  "file_count": 67,
+  "bytes": 555532,
+  "files": [
+    {
+      "path": ".github/workflows/checks.yml",
+      "sha256": "1c8bf4e7eea854f0652e42232ed39a70f5d161b316975da1a284b0099a81a26e",
+      "size": 426
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "77193344910c209c15f63dba8641ece2d3002c5659a72d606ac57837c11f02e7",
+      "size": 298
+    },
+    {
+      "path": "BBL.jl",
+      "sha256": "d323caca54a2cfdc6d3853cae9220cbf616fb9b97b02310d332b1c78ad2c9a62",
+      "size": 816
+    },
+    {
+      "path": "BBLConfig.jl",
+      "sha256": "6e6ee7d881ea017ad27aef675559fb5ebf6bdbbad0edd3acc3723f2a5239292d",
+      "size": 11529
+    },
+    {
+      "path": "BBLStateSpace.jl",
+      "sha256": "b0f7dd184caeaeba14d577e9766e8efff618ffd95ddf4e0287d4b5ea0673c5b5",
+      "size": 8091
+    },
+    {
+      "path": "BBLTypes.jl",
+      "sha256": "80d4504975280302fc8e5d2f1b5eb66b78df44abf68851d23f6ed6279e8ce06c",
+      "size": 23091
+    },
+    {
+      "path": "BertrandProfitProc.jl",
+      "sha256": "667967c9be25fc7233678cb73fa87afc8344d5885e5e6a1e0822b29a97d43413",
+      "size": 11013
+    },
+    {
+      "path": "BootstrapCI.jl",
+      "sha256": "cbb6b0a754c00077c9c40547a9360db017390eff983aed3af59aa683260b538c",
+      "size": 10934
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "afd4487d034cf74147667605b909b5ff1fbf0c87a5c08bf8583ecc6b78c0e8f1",
+      "size": 751
+    },
+    {
+      "path": "ConfidenceRegions.jl",
+      "sha256": "a8078f57d39f75b00866bde7bf1a16b70f70f2cbaba4f27eb3824d8c9a4961b9",
+      "size": 14485
+    },
+    {
+      "path": "ContinuousTime.jl",
+      "sha256": "5cd1af53312bff2992805f3ac339c3b1ba8ea71279811e361524ecd59a590df8",
+      "size": 29572
+    },
+    {
+      "path": "DGPSim.jl",
+      "sha256": "5e1d7326c4c84649a4a7660ab356dfefa01272c42460899b43fbd91727e245cc",
+      "size": 15463
+    },
+    {
+      "path": "DemandCostProc.jl",
+      "sha256": "1464b92f5b05d825d0e18a953b620c9a512a1a688e146740dfb0f11dd91e1678",
+      "size": 18515
+    },
+    {
+      "path": "EstEntryProc.jl",
+      "sha256": "8b073b8ac5e9a70d574b957404af5de14cdfa430bdebfdcff941d8e0ef97deb1",
+      "size": 13664
+    },
+    {
+      "path": "EstProc.jl",
+      "sha256": "489bdee7acbda1ab878ea9bd3ccc8d576f20d785c3a5e0c925c2a66bbba964a7",
+      "size": 16462
+    },
+    {
+      "path": "Estimation.jl",
+      "sha256": "42e5040196edc1ff26448b96e8a2df783e4cf88b0cdaf0a94bb1224b73ea1559",
+      "size": 40978
+    },
+    {
+      "path": "ExactW.jl",
+      "sha256": "b30c507f9167c2c74cb03eda4f29ab9c7bb37142b7361a4cbf172c0ba4767442",
+      "size": 5472
+    },
+    {
+      "path": "GmOpt.jl",
+      "sha256": "f6b72ec5b64384eb4679bd9cea6cf5ac5058a9502b207e6b4ee602dd73bc76bd",
+      "size": 7481
+    },
+    {
+      "path": "IneqProc.jl",
+      "sha256": "5c59eff54f642ab209c0e83eb6c484295faa02bda644216a3588207a197db917",
+      "size": 19850
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "89e01ae944de3d18695e3b01fe4580ebf158bbe95cef81e12e03e154a2881196",
+      "size": 1097
+    },
+    {
+      "path": "LLReg.jl",
+      "sha256": "554e708ef66bbf7503d0ae2f5eece42243c86ba76adb82d2a8304d7bb28d4e26",
+      "size": 8670
+    },
+    {
+      "path": "LoadEquil.jl",
+      "sha256": "d1ba367c33aec86f839f2641f5449db5c770fb15f9cf3d9ccb3419b36d4f9ade",
+      "size": 10630
+    },
+    {
+      "path": "Manifest.toml",
+      "sha256": "5319411735c4fa7157866284a286ceffb79cdea11e079fed76b1e617f7807f91",
+      "size": 19830
+    },
+    {
+      "path": "Model.jl",
+      "sha256": "7a157b9407af9140516c34e39f3a425b0969b3063bb585c911cf09fd5d57cb7c",
+      "size": 8566
+    },
+    {
+      "path": "MomentIdentification.jl",
+      "sha256": "50d9ec72ef49418ced7baddbf92ebafc43dfa44dd2bc7d582df43888d5ca705f",
+      "size": 2145
+    },
+    {
+      "path": "PakesMcGuire.jl",
+      "sha256": "ac56e36019593e27c6c509c161762e8180df1a60c13872b3a688fae2373378bc",
+      "size": 16575
+    },
+    {
+      "path": "PlotBBL.jl",
+      "sha256": "fda7e8b8af5087c492d7260c9b2fc7c7fb1d5408e65bb220e8e34599d609be52",
+      "size": 5103
+    },
+    {
+      "path": "Project.toml",
+      "sha256": "53bcd9430cdf57e8fb78d0943ee73512099c932c2fa9c0e5dc9ee70b08bc777f",
+      "size": 1041
+    },
+    {
+      "path": "README.md",
+      "sha256": "aa8e20fa72323cf5e58b18103cd253a581e0c6d283cced8a7cda1d75bcce8f63",
+      "size": 7569
+    },
+    {
+      "path": "RegulatoryGames.jl",
+      "sha256": "6112a37780039bccf763b5f7aebb444bb2053d5813caa4e4e7df51fbc4b08146",
+      "size": 12023
+    },
+    {
+      "path": "SubsampleSE.jl",
+      "sha256": "56e68808d5bdd248189f0ae6d40e009571a458e70ce0020b979280f1350f64cf",
+      "size": 11156
+    },
+    {
+      "path": "WProc.jl",
+      "sha256": "4991dc8cf8254718f84b587e7a9f53cc8ff5ecc4d37694b05f85d35b4be97f48",
+      "size": 18561
+    },
+    {
+      "path": "docs/limitations.md",
+      "sha256": "8d326464cdfd8a66aa927447cd5cf64d9982605af1fc5e2535154572cf6e508f",
+      "size": 8510
+    },
+    {
+      "path": "examples/simulate.jl",
+      "sha256": "80b7f218fb15f68b2be2821f2cc6ce091457af917bd26310f2cb5f9e9c2db54b",
+      "size": 554
+    },
+    {
+      "path": "ext/BBLJuliaPlotsExt.jl",
+      "sha256": "f8fb4027238430220c6d84cf33eede817a82c7e8a00594d59761cc42a00a9a49",
+      "size": 511
+    },
+    {
+      "path": "inspect_gauss_files.jl",
+      "sha256": "64f320a38c3a88baf3e43c952e739cb01de3289bfb8a4934aab6a8944a9e75b6",
+      "size": 2666
+    },
+    {
+      "path": "run_bbl.jl",
+      "sha256": "ced511aa307933ef23aba4386a1c897bcd6d28ac1f907f6c5951238a9b1f3e9f",
+      "size": 3406
+    },
+    {
+      "path": "run_bbl2.jl",
+      "sha256": "92c99ac3c82e47015c618a8fbba03c395b2f8f0526c5c69157351482e7140138",
+      "size": 5199
+    },
+    {
+      "path": "run_bbl2_ci.jl",
+      "sha256": "4c1b107af900c107d80bd7d186180c51624e6f617c8fcbbef31dc2308267f19d",
+      "size": 8519
+    },
+    {
+      "path": "run_bbl_equil.jl",
+      "sha256": "766b77327a13ac4214292b618e76c465650916e394ad89966d3e08125653c2da",
+      "size": 23754
+    },
+    {
+      "path": "run_ct_mpe.jl",
+      "sha256": "6d6b9ad1eb1c1863e48c376e192e470bf88fea966f0cab1fcf53cd9963892fca",
+      "size": 1292
+    },
+    {
+      "path": "run_ct_sim.jl",
+      "sha256": "5657426bbade0b6f9d8a2e31dbe22801b1d23b30d8972e02b89c9ef9d319d353",
+      "size": 2219
+    },
+    {
+      "path": "run_model_demo.jl",
+      "sha256": "7c8d216f08f84807b8404cf2ec5f741a282001adafe4ae23e2dee378cfd7a6c9",
+      "size": 1369
+    },
+    {
+      "path": "run_pakes_mcguire.jl",
+      "sha256": "297f3b42800661ee1a0eed48a71f2f7d8aed70f1ada9ddfd708d67cafb427e7f",
+      "size": 3628
+    },
+    {
+      "path": "run_payoff_diagnostics.jl",
+      "sha256": "4bf28301a5c9daedd9e0a76fc951b06fc28789023e7244916e1315806623cb50",
+      "size": 3415
+    },
+    {
+      "path": "run_payoff_inference.jl",
+      "sha256": "5016b7df0816fd2c622c9b6620926027a54bf0ab9117dc4e86d4531c6a37a88a",
+      "size": 2002
+    },
+    {
+      "path": "src/BBLJulia.jl",
+      "sha256": "c0da3eb56c98c1afab37e868a9b2d1a6aa503bbdda83b72241fa44f7c2cdc574",
+      "size": 3338
+    },
+    {
+      "path": "test/confidence_regions.jl",
+      "sha256": "6d9370a4104cfecb9b13a40f95e39a4f1e2ae419ccf240222f6ea58d92e95575",
+      "size": 6143
+    },
+    {
+      "path": "test/config_state_tests.jl",
+      "sha256": "7ef8ef6c56b043713e86c98dd693c48572f6bcf515f0fb0b01d3da5cb76a9900",
+      "size": 2362
+    },
+    {
+      "path": "test/continuous_time_validation_tests.jl",
+      "sha256": "fcf194c74dbe03f874a06aa571b607d3c3a4722202fde64308cc26967446beae",
+      "size": 6937
+    },
+    {
+      "path": "test/demand_cost_tests.jl",
+      "sha256": "bb564ca89555466413aef78e5518624909508ce755fc8f3959545671b14ebaf0",
+      "size": 2564
+    },
+    {
+      "path": "test/estimation_llreg_entry.jl",
+      "sha256": "32d80227852fe9d5fe274954b493b6e0af33056da39e080d1c6573bf24e64f8c",
+      "size": 6231
+    },
+    {
+      "path": "test/estimation_w_gm_ineq.jl",
+      "sha256": "58bf1d1cc6814a600c1fc9587b8e938a46776be207dc771fd950eaa1bf4f811f",
+      "size": 7129
+    },
+    {
+      "path": "test/fixtures/Plots/Project.toml",
+      "sha256": "214131cc08395ee205107985ff5a62af427a9a64eb3bb3e57bbb627406000bc0",
+      "size": 81
+    },
+    {
+      "path": "test/fixtures/Plots/src/Plots.jl",
+      "sha256": "8107bd74384011c25e0b400bb4c12efe131018c14d584fd2bdf0d6ec1a00039f",
+      "size": 214
+    },
+    {
+      "path": "test/gauss_block_tests.jl",
+      "sha256": "97456cbe65b31cbc83b6571394de15801cdc87827798c6d522006883c83e4190",
+      "size": 5725
+    },
+    {
+      "path": "test/gauss_exact_numerics_tests.jl",
+      "sha256": "2272ee8822fef4ec3f73b598d172e6564550db43935930533dae560de32e764b",
+      "size": 13015
+    },
+    {
+      "path": "test/gauss_replication_tests.jl",
+      "sha256": "582ae5963b5f2152f84b408e03e42a6a9b88b249e2a2e6dceb4f33f6eea33dac",
+      "size": 10434
+    },
+    {
+      "path": "test/headless_package_load.jl",
+      "sha256": "d61b6314023f1dadc865f6ffc3ba261c896e78f0264889d09f0ff9dc99d735f8",
+      "size": 404
+    },
+    {
+      "path": "test/inference_panel_resampling.jl",
+      "sha256": "4aa6da28c291aa8389dfdc3a8d7cf020dc41f673450e53f96303062c4ec55f83",
+      "size": 10132
+    },
+    {
+      "path": "test/model_regression_tests.jl",
+      "sha256": "78ec6a1ac18f3a3e3b0dcd7643c6abfa7a7ea728af34ebf43abfc1c176f4571c",
+      "size": 8032
+    },
+    {
+      "path": "test/optional_plots_extension.jl",
+      "sha256": "5944e6bf0bf38e56acbf16c78027233b57b66826681dc1b645d13535713df33a",
+      "size": 930
+    },
+    {
+      "path": "test/runtests.jl",
+      "sha256": "7b2d538bca4a877088f13138472ab91fce8986145e0f3e5cd78b04151f28da56",
+      "size": 734
+    },
+    {
+      "path": "validation/clean_subset_tests.log",
+      "sha256": "d7735aeafbc92557b9fb88e55d05e2a11da77145c6eef1520be5e0c776b56fef",
+      "size": 7489
+    },
+    {
+      "path": "validation/ct_reference.jl",
+      "sha256": "703c4866e0f68fad623314aa6fdc1d07d46b2f749697df590aaf463a5bfcf205",
+      "size": 11140
+    },
+    {
+      "path": "validation/original_core_tests.log",
+      "sha256": "000f092e4b3e32a8779a65f90352f706a4cd3a16ee2f6dc3cb92b8fcf8f67bcd",
+      "size": 7490
+    },
+    {
+      "path": "validation/release_audit.json",
+      "sha256": "c30b027f919982bd5b1a3c1d7ecb0a7acf91208fac13f9d0cdda3d430d5102ed",
+      "size": 6107
+    }
+  ]
+}

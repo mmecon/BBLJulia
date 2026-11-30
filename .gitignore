@@ -1,0 +1,26 @@
+# Julia caches and machine-local state
+.julia/
+.julia_depot/
+*.ji
+*.dylib
+*.dylib.dSYM/
+*.so
+*.dll
+
+# Generated estimates, simulations, and graphics
+results/
+plots/
+checkpoints/
+*.jls
+*.tmp
+*.cov
+coverage/
+coverage*.info
+
+# Editor, OS, and environment state
+.DS_Store
+.vscode/
+*.swp
+*~
+.env
+.env.*
